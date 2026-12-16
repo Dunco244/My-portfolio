@@ -1,0 +1,86 @@
+.page {
+  min-height: 100vh;
+  padding-top: 100px;
+  position: relative;
+  width: 100%;
+}
+
+.page-header {
+  text-align: center;
+  padding: 60px 5% 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.page-subtitle {
+  font-size: 1.3rem;
+  color: var(--text-secondary);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Home page - shows all sections */
+.home-page {
+  padding-top: 0;
+}
+
+.home-page .hero {
+  padding-top: 120px;
+}
+
+.home-page .about,
+.home-page .services,
+.home-page .projects,
+.home-page .contact {
+  padding: 100px 5%;
+}
+
+/* Individual pages - remove extra padding */
+.about-page .about,
+.services-page .services,
+.projects-page .projects,
+.contact-page .contact {
+  padding-top: 20px;
+  padding-bottom: 60px;
+}
+
+/* Remove section headers since we have page headers on individual pages */
+.about-page .section-header,
+.services-page .section-header,
+.projects-page .section-header,
+.contact-page .section-header {
+  display: none;
+}
+
+/* Keep section headers on home page */
+.home-page .section-header {
+  display: block;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .page {
+    padding-top: 80px;
+  }
+  
+  .page-header {
+    padding: 40px 5% 30px;
+  }
+  
+  .page-title {
+    font-size: 2.5rem;
+  }
+  
+  .page-subtitle {
+    font-size: 1.1rem;
+  }
+}
